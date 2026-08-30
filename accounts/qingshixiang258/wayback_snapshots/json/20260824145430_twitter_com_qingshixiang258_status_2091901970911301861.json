@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1700935161301655552",
+    "conversation_id": "2091844123305369931",
+    "created_at": "2026-08-24T14:54:30.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-24T15:54:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2091901970911301861"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1347843315345969157",
+          "start": 0,
+          "username": "Se8We9Rr6At4Man"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2091901970911301861",
+    "in_reply_to_user_id": "1347843315345969157",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2091844123305369931",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Se8We9Rr6At4Man 啊？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2091844112685428736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQe5Iy4bcAA0gqY.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700935161301655552",
+        "conversation_id": "2091844123305369931",
+        "created_at": "2026-08-24T14:54:30.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-24T15:54:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2091901970911301861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1347843315345969157",
+              "start": 0,
+              "username": "Se8We9Rr6At4Man"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2091901970911301861",
+        "in_reply_to_user_id": "1347843315345969157",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2091844123305369931",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Se8We9Rr6At4Man 啊？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2091844112685428736"
+          ]
+        },
+        "author_id": "1347843315345969157",
+        "conversation_id": "2091844123305369931",
+        "created_at": "2026-08-24T11:04:38.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-24T12:04:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2091844123305369931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bbA6tCglAK",
+              "end": 53,
+              "expanded_url": "https://x.com/Se8We9Rr6At4Man/status/2091844123305369931/photo/1",
+              "media_key": "3_2091844112685428736",
+              "start": 30,
+              "url": "https://t.co/bbA6tCglAK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2091844123305369931",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2091844112685428736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 110,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "盘仓库的时候居然在仓库的角落里发现了一袋无人认领的铝热剂🫨 https://t.co/bbA6tCglAK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2091901970911301861",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086561175618396160/79oQ11_P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2003,
+          "following_count": 1670,
+          "like_count": 45281,
+          "listed_count": 8,
+          "media_count": 1396,
+          "tweet_count": 21777
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-09T09:51:11.000Z",
+        "description": "一般路过社畜/翻墙穷蛆",
+        "id": "1347843315345969157",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2091844123305369931",
+        "name": "下水道鼠人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1347843315345969157/1684236977",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1925267073984507905/JvDsAmLd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 1814,
+          "like_count": 56390,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 1357
+        },
+        "url": "",
+        "username": "Se8We9Rr6At4Man",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

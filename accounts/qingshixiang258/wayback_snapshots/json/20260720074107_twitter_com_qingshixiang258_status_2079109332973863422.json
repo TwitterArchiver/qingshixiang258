@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2078896043132080128"
+      ],
+      "media_source_tweet_id": [
+        "2078896165639299569"
+      ]
+    },
+    "author_id": "1700935161301655552",
+    "conversation_id": "2079109332973863422",
+    "created_at": "2026-07-20T07:41:07.000Z",
+    "edit_controls": {
+      "editable_until": "2026-07-20T08:41:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2079109332973863422"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1698704178619838465",
+          "start": 3,
+          "username": "EdKur66"
+        },
+        {
+          "end": 52,
+          "id": "1111128260480425985",
+          "start": 42,
+          "username": "CenturiiC"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IwuIPGvOIl",
+          "end": 76,
+          "expanded_url": "https://x.com/EdKur66/status/2078896165639299569/video/1",
+          "media_key": "13_2078896043132080128",
+          "start": 53,
+          "url": "https://t.co/IwuIPGvOIl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2079109332973863422",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1274
+    },
+    "referenced_tweets": [
+      {
+        "id": "2078896165639299569",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EdKur66: Scribe Train\n\nCharacters by: @CenturiiC https://t.co/IwuIPGvOIl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19520,
+        "height": 906,
+        "media_key": "13_2078896043132080128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2078896043132080128/img/QI0ReeV-mYII3sUl.jpg",
+        "public_metrics": {
+          "view_count": 89897
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2078896043132080128/vid/avc1/354x270/aR0_sKUJt3GKhUMA.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2078896043132080128/vid/avc1/472x360/PGEFkdBxp64KY_rj.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2078896043132080128/vid/avc1/946x720/fDUGNacEqkW6OfWF.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2078896043132080128/pl/vgMgG-Qs1cNepLZt.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1192
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2078896043132080128"
+          ]
+        },
+        "author_id": "1698704178619838465",
+        "conversation_id": "2078896165639299569",
+        "created_at": "2026-07-19T17:34:04.000Z",
+        "edit_controls": {
+          "editable_until": "2026-07-19T18:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2078896165639299569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "1111128260480425985",
+              "start": 29,
+              "username": "CenturiiC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IwuIPGvOIl",
+              "end": 63,
+              "expanded_url": "https://x.com/EdKur66/status/2078896165639299569/video/1",
+              "media_key": "13_2078896043132080128",
+              "start": 40,
+              "url": "https://t.co/IwuIPGvOIl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2078896165639299569",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2112,
+          "impression_count": 154732,
+          "like_count": 17809,
+          "quote_count": 1,
+          "reply_count": 29,
+          "retweet_count": 1274
+        },
+        "reply_settings": "everyone",
+        "text": "Scribe Train\n\nCharacters by: @CenturiiC https://t.co/IwuIPGvOIl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2078896043132080128"
+          ],
+          "media_source_tweet_id": [
+            "2078896165639299569"
+          ]
+        },
+        "author_id": "1700935161301655552",
+        "conversation_id": "2079109332973863422",
+        "created_at": "2026-07-20T07:41:07.000Z",
+        "edit_controls": {
+          "editable_until": "2026-07-20T08:41:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2079109332973863422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1698704178619838465",
+              "start": 3,
+              "username": "EdKur66"
+            },
+            {
+              "end": 52,
+              "id": "1111128260480425985",
+              "start": 42,
+              "username": "CenturiiC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IwuIPGvOIl",
+              "end": 76,
+              "expanded_url": "https://x.com/EdKur66/status/2078896165639299569/video/1",
+              "media_key": "13_2078896043132080128",
+              "start": 53,
+              "url": "https://t.co/IwuIPGvOIl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2079109332973863422",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1274
+        },
+        "referenced_tweets": [
+          {
+            "id": "2078896165639299569",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EdKur66: Scribe Train\n\nCharacters by: @CenturiiC https://t.co/IwuIPGvOIl"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "location": "风起地",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073803758740680704/YZVdSnpB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1995,
+          "following_count": 1682,
+          "like_count": 44752,
+          "listed_count": 9,
+          "media_count": 1360,
+          "tweet_count": 21466
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false
+      },
+      {
+        "created_at": "2023-09-04T14:27:17.000Z",
+        "description": "Until Then\nUntil The\nUntil Th\nUntil T\nUntil\nUntil\nUnti\nUnt\nUn\nU\n\nHe/Him\n19 y/o\nPfp: Ogami Daikichi - Monsters of Earth",
+        "id": "1698704178619838465",
+        "name": "EdKur",
+        "pinned_tweet_id": "2065771863490580892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076251030875246592/QCY_-kFY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 375,
+          "following_count": 175,
+          "like_count": 14659,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 83
+        },
+        "url": "",
+        "username": "EdKur66",
+        "verified": false
+      },
+      {
+        "created_at": "2019-03-28T04:49:55.000Z",
+        "description": "history/yuri artist\nall my characters are very gay\nsometimes 🔞\n\nif you'd like to help me grow please consider my patreon in \nhttps://t.co/OxfF0tsjON",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "patreon.com/centuriichan",
+                "end": 148,
+                "expanded_url": "http://patreon.com/centuriichan",
+                "start": 125,
+                "url": "https://t.co/OxfF0tsjON"
+              }
+            ]
+          }
+        },
+        "id": "1111128260480425985",
+        "name": "centurii-chan",
+        "pinned_tweet_id": "2006328817619718275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1552674778489962496/GBaOa6NH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 625315,
+          "following_count": 2831,
+          "like_count": 23943,
+          "listed_count": 1627,
+          "media_count": 1973,
+          "tweet_count": 7454
+        },
+        "url": "",
+        "username": "CenturiiC",
+        "verified": true
+      }
+    ]
+  }
+}
