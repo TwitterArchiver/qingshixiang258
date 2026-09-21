@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1700935161301655552",
+    "conversation_id": "2100150619499868203",
+    "created_at": "2026-09-16T09:57:42.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T10:57:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100162200069681634"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1193167151596634112",
+          "start": 0,
+          "username": "KiminTW_Offical"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100162200069681634",
+    "in_reply_to_user_id": "1193167151596634112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100150619499868203",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KiminTW_Offical 又酷又商务"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3445,
+        "media_key": "3_2100150602995277824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSU72KpbIAAV14B.jpg",
+        "width": 1914
+      },
+      {
+        "height": 2062,
+        "media_key": "3_2100150612726022144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSU72u5agAAx4nU.jpg",
+        "width": 1553
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700935161301655552",
+        "conversation_id": "2100150619499868203",
+        "created_at": "2026-09-16T09:57:42.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T10:57:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100162200069681634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1193167151596634112",
+              "start": 0,
+              "username": "KiminTW_Offical"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100162200069681634",
+        "in_reply_to_user_id": "1193167151596634112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100150619499868203",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KiminTW_Offical 又酷又商务"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100150602995277824",
+            "3_2100150612726022144"
+          ]
+        },
+        "author_id": "1193167151596634112",
+        "conversation_id": "2100150619499868203",
+        "created_at": "2026-09-16T09:11:41.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T10:11:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100150619499868203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rwfZjJk6VT",
+              "end": 44,
+              "expanded_url": "https://x.com/KiminTW_Offical/status/2100150619499868203/photo/1",
+              "media_key": "3_2100150602995277824",
+              "start": 21,
+              "url": "https://t.co/rwfZjJk6VT"
+            },
+            {
+              "display_url": "pic.x.com/rwfZjJk6VT",
+              "end": 44,
+              "expanded_url": "https://x.com/KiminTW_Offical/status/2100150619499868203/photo/1",
+              "media_key": "3_2100150612726022144",
+              "start": 21,
+              "url": "https://t.co/rwfZjJk6VT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100150619499868203",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100150602995277824"
+          },
+          {
+            "media_key": "3_2100150612726022144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 608,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉老登🥴\n\n頭髮估計得十月多才長回來了（ https://t.co/rwfZjJk6VT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2100162200069681634",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098859467203035136/6PesI1Th_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2012,
+          "following_count": 1669,
+          "like_count": 46087,
+          "listed_count": 8,
+          "media_count": 1424,
+          "tweet_count": 21960
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-09T14:03:22.000Z",
+        "description": "男|台中人|時政基本評論|生活推為主|威權壬|排用機槍兵|藍綠白和無腦粉紅勿擾 \n好哥們@AyanamiRikako 廚子@GlunekiKCA  小綠@lamte15072 老保之友 @caswerlebel05",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 44,
+                "username": "AyanamiRikako"
+              },
+              {
+                "end": 72,
+                "start": 61,
+                "username": "GlunekiKCA"
+              },
+              {
+                "end": 87,
+                "start": 76,
+                "username": "lamte15072"
+              },
+              {
+                "end": 107,
+                "start": 93,
+                "username": "caswerlebel05"
+              }
+            ]
+          }
+        },
+        "id": "1193167151596634112",
+        "is_identity_verified": false,
+        "location": "東亞防禦倡議協議組織（E.A.D.I）",
+        "most_recent_tweet_id": "2100162027805413615",
+        "name": "拉斯普金不是阿金🇨🇳🇹🇼",
+        "pinned_tweet_id": "1959219877324947468",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1193167151596634112/1766143693",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086341671093157889/qfbbOFxZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21158,
+          "following_count": 2957,
+          "like_count": 326491,
+          "listed_count": 32,
+          "media_count": 6230,
+          "tweet_count": 62792
+        },
+        "url": "",
+        "username": "KiminTW_Offical",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

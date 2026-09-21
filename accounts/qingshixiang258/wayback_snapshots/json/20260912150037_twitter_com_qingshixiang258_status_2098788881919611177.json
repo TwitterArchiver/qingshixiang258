@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1700935161301655552",
+    "conversation_id": "2098762475114316285",
+    "created_at": "2026-09-12T15:00:37.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-12T16:00:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098788881919611177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2010745867985367040",
+          "start": 0,
+          "username": "flyoldmantou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098788881919611177",
+    "in_reply_to_user_id": "2010745867985367040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098762475114316285",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flyoldmantou 老大，od 不好！"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2098762475114316285].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2098762475114316285",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2098762475114316285"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700935161301655552",
+        "conversation_id": "2098762475114316285",
+        "created_at": "2026-09-12T15:00:37.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T16:00:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098788881919611177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2010745867985367040",
+              "start": 0,
+              "username": "flyoldmantou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098788881919611177",
+        "in_reply_to_user_id": "2010745867985367040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098762475114316285",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flyoldmantou 老大，od 不好！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2098788881919611177",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094055232741543936/kx88fGp2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2018,
+          "following_count": 1673,
+          "like_count": 45915,
+          "listed_count": 8,
+          "media_count": 1421,
+          "tweet_count": 21933
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-12T16:09:17.000Z",
+        "description": "周敦颐未必有我爱莲",
+        "id": "2010745867985367040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2062536422809379287",
+        "name": "爱莲说",
+        "pinned_tweet_id": "2097621135328420256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010745867985367040/1768235153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011121821329080322/CRXhhk0l_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 41,
+          "like_count": 2584,
+          "listed_count": 1,
+          "media_count": 400,
+          "tweet_count": 2458
+        },
+        "url": "",
+        "username": "flyoldmantou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

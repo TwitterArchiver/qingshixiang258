@@ -1,0 +1,613 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2095393610497990656",
+        "3_2095393619872215040",
+        "3_2095393628906745857",
+        "3_2095393638310346753"
+      ],
+      "media_source_tweet_id": [
+        "2095393647441346984",
+        "2095393647441346984",
+        "2095393647441346984",
+        "2095393647441346984"
+      ]
+    },
+    "author_id": "1700935161301655552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1534983244998844416",
+          "name": "Warhammer 40,000"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1534983244998844416",
+          "name": "Warhammer 40,000"
+        }
+      }
+    ],
+    "conversation_id": "2095441928401858801",
+    "created_at": "2026-09-03T09:21:01.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-03T10:21:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2095441928401858801"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 14,
+          "tag": "MiniaturePainting"
+        },
+        {
+          "end": 43,
+          "start": 33,
+          "tag": "warhammer"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2073788331738238976",
+          "start": 3,
+          "username": "jierjie0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KteJ9HevdR",
+          "end": 67,
+          "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+          "media_key": "3_2095393610497990656",
+          "start": 44,
+          "url": "https://t.co/KteJ9HevdR"
+        },
+        {
+          "display_url": "pic.x.com/KteJ9HevdR",
+          "end": 67,
+          "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+          "media_key": "3_2095393619872215040",
+          "start": 44,
+          "url": "https://t.co/KteJ9HevdR"
+        },
+        {
+          "display_url": "pic.x.com/KteJ9HevdR",
+          "end": 67,
+          "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+          "media_key": "3_2095393628906745857",
+          "start": 44,
+          "url": "https://t.co/KteJ9HevdR"
+        },
+        {
+          "display_url": "pic.x.com/KteJ9HevdR",
+          "end": 67,
+          "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+          "media_key": "3_2095393638310346753",
+          "start": 44,
+          "url": "https://t.co/KteJ9HevdR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095441928401858801",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2095393610497990656"
+      },
+      {
+        "media_key": "3_2095393619872215040"
+      },
+      {
+        "media_key": "3_2095393628906745857"
+      },
+      {
+        "media_key": "3_2095393638310346753"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095393647441346984",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jierjie0: #MiniaturePainting #warhammer https://t.co/KteJ9HevdR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1362,
+        "media_key": "3_2095393610497990656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRRVYwpbIAAPUBH.jpg",
+        "width": 1388
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2095393619872215040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRRVZTkacAABF9u.jpg",
+        "width": 1181
+      },
+      {
+        "height": 1047,
+        "media_key": "3_2095393628906745857",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRRVZ1OacAEBQFa.jpg",
+        "width": 974
+      },
+      {
+        "height": 2236,
+        "media_key": "3_2095393638310346753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRRVaYQaAAEINBu.jpg",
+        "width": 1875
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095393610497990656",
+            "3_2095393619872215040",
+            "3_2095393628906745857",
+            "3_2095393638310346753"
+          ],
+          "media_source_tweet_id": [
+            "2095393647441346984",
+            "2095393647441346984",
+            "2095393647441346984",
+            "2095393647441346984"
+          ]
+        },
+        "author_id": "1700935161301655552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          }
+        ],
+        "conversation_id": "2095441928401858801",
+        "created_at": "2026-09-03T09:21:01.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T10:21:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095441928401858801"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 14,
+              "tag": "MiniaturePainting"
+            },
+            {
+              "end": 43,
+              "start": 33,
+              "tag": "warhammer"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2073788331738238976",
+              "start": 3,
+              "username": "jierjie0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 67,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393610497990656",
+              "start": 44,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 67,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393619872215040",
+              "start": 44,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 67,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393628906745857",
+              "start": 44,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 67,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393638310346753",
+              "start": 44,
+              "url": "https://t.co/KteJ9HevdR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095441928401858801",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2095393610497990656"
+          },
+          {
+            "media_key": "3_2095393619872215040"
+          },
+          {
+            "media_key": "3_2095393628906745857"
+          },
+          {
+            "media_key": "3_2095393638310346753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095393647441346984",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jierjie0: #MiniaturePainting #warhammer https://t.co/KteJ9HevdR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095393610497990656",
+            "3_2095393619872215040",
+            "3_2095393628906745857",
+            "3_2095393638310346753"
+          ]
+        },
+        "author_id": "2073788331738238976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1534983244998844416",
+              "name": "Warhammer 40,000"
+            }
+          }
+        ],
+        "conversation_id": "2095393647441346984",
+        "created_at": "2026-09-03T06:09:10.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T07:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095393647441346984"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 0,
+              "tag": "MiniaturePainting"
+            },
+            {
+              "end": 29,
+              "start": 19,
+              "tag": "warhammer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 53,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393610497990656",
+              "start": 30,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 53,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393619872215040",
+              "start": 30,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 53,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393628906745857",
+              "start": 30,
+              "url": "https://t.co/KteJ9HevdR"
+            },
+            {
+              "display_url": "pic.x.com/KteJ9HevdR",
+              "end": 53,
+              "expanded_url": "https://x.com/jierjie0/status/2095393647441346984/photo/1",
+              "media_key": "3_2095393638310346753",
+              "start": 30,
+              "url": "https://t.co/KteJ9HevdR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095393647441346984",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2095393610497990656"
+          },
+          {
+            "media_key": "3_2095393619872215040"
+          },
+          {
+            "media_key": "3_2095393628906745857"
+          },
+          {
+            "media_key": "3_2095393638310346753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#MiniaturePainting #warhammer https://t.co/KteJ9HevdR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2095441928401858801",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094055232741543936/kx88fGp2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2012,
+          "following_count": 1672,
+          "like_count": 45517,
+          "listed_count": 8,
+          "media_count": 1407,
+          "tweet_count": 21867
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-05T15:18:34.000Z",
+        "description": "诺丁汉树脂（塑料），英国小玩具沉迷者，喜欢画微缩模型，喜欢战锤，喜欢暗黑天使，不定期分享涂装。#MiniaturePainting #warhammer",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 65,
+                "start": 47,
+                "tag": "MiniaturePainting"
+              },
+              {
+                "end": 76,
+                "start": 66,
+                "tag": "warhammer"
+              }
+            ]
+          }
+        },
+        "id": "2073788331738238976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095393647441346984",
+        "name": "杰基尔",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073788975337332736/mAohb_0i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 1,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "jierjie0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

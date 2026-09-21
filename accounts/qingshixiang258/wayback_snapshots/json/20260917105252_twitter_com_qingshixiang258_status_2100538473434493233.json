@@ -1,0 +1,434 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2100380456789458945"
+      ],
+      "media_source_tweet_id": [
+        "2100380464351703117"
+      ]
+    },
+    "author_id": "1700935161301655552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      }
+    ],
+    "conversation_id": "2100538473434493233",
+    "created_at": "2026-09-17T10:52:52.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T11:52:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100538473434493233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "824208770389524481",
+          "start": 3,
+          "username": "motaberarenaiyo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bq3mJH9qRX",
+          "end": 52,
+          "expanded_url": "https://x.com/motaberarenaiyo/status/2100380464351703117/photo/1",
+          "media_key": "3_2100380456789458945",
+          "start": 29,
+          "url": "https://t.co/Bq3mJH9qRX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100538473434493233",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2100380456789458945"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1079
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100380464351703117",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @motaberarenaiyo: 古来征戦幾人回 https://t.co/Bq3mJH9qRX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1086,
+        "media_key": "3_2100380456789458945",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSYM5awbwAEyup9.jpg",
+        "width": 1448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100380456789458945"
+          ],
+          "media_source_tweet_id": [
+            "2100380464351703117"
+          ]
+        },
+        "author_id": "1700935161301655552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          }
+        ],
+        "conversation_id": "2100538473434493233",
+        "created_at": "2026-09-17T10:52:52.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T11:52:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100538473434493233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "824208770389524481",
+              "start": 3,
+              "username": "motaberarenaiyo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bq3mJH9qRX",
+              "end": 52,
+              "expanded_url": "https://x.com/motaberarenaiyo/status/2100380464351703117/photo/1",
+              "media_key": "3_2100380456789458945",
+              "start": 29,
+              "url": "https://t.co/Bq3mJH9qRX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100538473434493233",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100380456789458945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1079
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100380464351703117",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @motaberarenaiyo: 古来征戦幾人回 https://t.co/Bq3mJH9qRX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100380456789458945"
+          ]
+        },
+        "author_id": "824208770389524481",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          }
+        ],
+        "conversation_id": "2100380464351703117",
+        "created_at": "2026-09-17T00:25:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T01:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100380464351703117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bq3mJH9qRX",
+              "end": 31,
+              "expanded_url": "https://x.com/motaberarenaiyo/status/2100380464351703117/photo/1",
+              "media_key": "3_2100380456789458945",
+              "start": 8,
+              "url": "https://t.co/Bq3mJH9qRX"
+            },
+            {
+              "display_url": "x.com/hirokatz/statu…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/hirokatz/status/2100352091873333420",
+              "start": 32,
+              "url": "https://t.co/KG7B5KcrsN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100380464351703117",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100380456789458945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 673,
+          "impression_count": 291747,
+          "like_count": 4963,
+          "quote_count": 50,
+          "reply_count": 20,
+          "retweet_count": 1079
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100352091873333420",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "古来征戦幾人回 https://t.co/Bq3mJH9qRX https://t.co/KG7B5KcrsN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2100538473434493233",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098859467203035136/6PesI1Th_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2013,
+          "following_count": 1670,
+          "like_count": 46217,
+          "listed_count": 8,
+          "media_count": 1424,
+          "tweet_count": 21974
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-25T10:54:18.000Z",
+        "description": "飼っているねこがフワフワ。6X。アイコンは押切蓮介先生。",
+        "id": "824208770389524481",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100530126190752059",
+        "name": "過食B",
+        "pinned_tweet_id": "1269892200604635136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/824208770389524481/1695473299",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1184790570092261381/xdXTSbEW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13948,
+          "following_count": 3714,
+          "like_count": 89527,
+          "listed_count": 149,
+          "media_count": 5279,
+          "tweet_count": 71395
+        },
+        "url": "",
+        "username": "motaberarenaiyo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
