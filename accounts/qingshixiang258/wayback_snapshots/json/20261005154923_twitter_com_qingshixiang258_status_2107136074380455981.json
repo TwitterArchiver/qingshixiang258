@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1700935161301655552",
+    "conversation_id": "2107132066903232701",
+    "created_at": "2026-10-05T15:49:23.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T16:49:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107136074380455981"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1969942699013980160",
+          "start": 0,
+          "username": "caswerlebel06"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107136074380455981",
+    "in_reply_to_user_id": "1969942699013980160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107132066903232701",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@caswerlebel06 没事，正常"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2107132066903232701].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2107132066903232701",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2107132066903232701"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700935161301655552",
+        "conversation_id": "2107132066903232701",
+        "created_at": "2026-10-05T15:49:23.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:49:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107136074380455981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1969942699013980160",
+              "start": 0,
+              "username": "caswerlebel06"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107136074380455981",
+        "in_reply_to_user_id": "1969942699013980160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107132066903232701",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@caswerlebel06 没事，正常"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2107136074380455981",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104658724950540288/io-K0FEe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2022,
+          "following_count": 1669,
+          "like_count": 47031,
+          "listed_count": 7,
+          "media_count": 1450,
+          "tweet_count": 22145
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-22T01:52:09.000Z",
+        "description": "樂中作苦，閑裏偷忙🦡\n\n更新读书笔记和简单历史考据研究，纯粹的“独乐乐”行为",
+        "id": "1969942699013980160",
+        "is_identity_verified": false,
+        "location": "中华人民共和国江苏省南京市鼓楼区华侨路街道广州路264号",
+        "most_recent_tweet_id": "2091916001424384318",
+        "name": "人煩樓里的V.Vans獾郎🦡（不定时回来）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969942699013980160/1787400348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104239893522358273/x2VXy-tZ_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 97,
+          "like_count": 6079,
+          "listed_count": 0,
+          "media_count": 314,
+          "tweet_count": 1396
+        },
+        "url": "",
+        "username": "caswerlebel06",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

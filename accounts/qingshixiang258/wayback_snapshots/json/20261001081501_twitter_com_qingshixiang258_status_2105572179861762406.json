@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1700935161301655552",
+    "conversation_id": "2105562073564622958",
+    "created_at": "2026-10-01T08:15:01.000Z",
+    "display_text_range": [
+      10,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T09:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105572179861762406"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1570466382365728771",
+          "start": 0,
+          "username": "m8o9j6i4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "mobile.yangkeduo.com/goods1.html?ps…",
+          "end": 33,
+          "expanded_url": "https://mobile.yangkeduo.com/goods1.html?ps=BbOaKnKY4H",
+          "start": 10,
+          "unwound_url": "https://mobile.yangkeduo.com/goods1.html?refer_share_id=eZyBj7VUklQEoJzgwSRNrNb5C6mHvyOx&refer_share_channel=copy_link&_oak_share_detail_id=14961074766&pxq_secret_key=HMGJKAERPGTJWBYRK22AMPZ2FPOXBD6XX4HC6BIOLKG2GSWAUHIQ&_oak_share_time=1790842483&share_oak_rcto=YWKD6TtKjnjsJYpaxWrqRMyYAd8SV4-afSRshD6pY1bsVgFLfgdMd3j1&share_uin=ZEPD4OT27L47OOFTABVHBANJXA_GEXDA&page_from=101&refer_share_uin=ZEPD4OT27L47OOFTABVHBANJXA_GEXDA&goods_id=787637908703&_oak_share_snapshot_num=3790&_oak_share_ticket=01-0000000029-9c33dd2be05bdbd9ed3b96a9daa0fe0bae7b6aab9d21e4f666856a6ad3c51cba-1792138484",
+          "url": "https://t.co/8t7gx53Y0c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105572179861762406",
+    "in_reply_to_user_id": "1570466382365728771",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105568000585949403",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@m8o9j6i4 https://t.co/8t7gx53Y0c"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2105568000585949403].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2105568000585949403",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2105568000585949403"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1700935161301655552",
+        "conversation_id": "2105562073564622958",
+        "created_at": "2026-10-01T08:15:01.000Z",
+        "display_text_range": [
+          10,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105572179861762406"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1570466382365728771",
+              "start": 0,
+              "username": "m8o9j6i4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "mobile.yangkeduo.com/goods1.html?ps…",
+              "end": 33,
+              "expanded_url": "https://mobile.yangkeduo.com/goods1.html?ps=BbOaKnKY4H",
+              "start": 10,
+              "unwound_url": "https://mobile.yangkeduo.com/goods1.html?refer_share_id=eZyBj7VUklQEoJzgwSRNrNb5C6mHvyOx&refer_share_channel=copy_link&_oak_share_detail_id=14961074766&pxq_secret_key=HMGJKAERPGTJWBYRK22AMPZ2FPOXBD6XX4HC6BIOLKG2GSWAUHIQ&_oak_share_time=1790842483&share_oak_rcto=YWKD6TtKjnjsJYpaxWrqRMyYAd8SV4-afSRshD6pY1bsVgFLfgdMd3j1&share_uin=ZEPD4OT27L47OOFTABVHBANJXA_GEXDA&page_from=101&refer_share_uin=ZEPD4OT27L47OOFTABVHBANJXA_GEXDA&goods_id=787637908703&_oak_share_snapshot_num=3790&_oak_share_ticket=01-0000000029-9c33dd2be05bdbd9ed3b96a9daa0fe0bae7b6aab9d21e4f666856a6ad3c51cba-1792138484",
+              "url": "https://t.co/8t7gx53Y0c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105572179861762406",
+        "in_reply_to_user_id": "1570466382365728771",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105568000585949403",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@m8o9j6i4 https://t.co/8t7gx53Y0c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2105572179861762406",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104658724950540288/io-K0FEe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2009,
+          "following_count": 1668,
+          "like_count": 46831,
+          "listed_count": 7,
+          "media_count": 1442,
+          "tweet_count": 22098
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-15T17:35:48.000Z",
+        "description": "我大号@mo6ji4 被封了😭\n最好最善良最可爱的好厚米：@BigFreshShrimp @SuperShrimp9000  @miku_suki393939\nemmmmmmmmm🚪14000000\n开放私信所以fo之前请私信说明，私密账号所以不认识的人不过\n有事联系不上找我的宝宝传话",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 3,
+                "username": "mo6ji4"
+              },
+              {
+                "end": 44,
+                "start": 29,
+                "username": "BigFreshShrimp"
+              },
+              {
+                "end": 61,
+                "start": 45,
+                "username": "SuperShrimp9000"
+              },
+              {
+                "end": 79,
+                "start": 63,
+                "username": "miku_suki393939"
+              }
+            ]
+          }
+        },
+        "id": "1570466382365728771",
+        "is_identity_verified": false,
+        "location": "厄普西隆南极总部",
+        "most_recent_tweet_id": "1861829673694666960",
+        "name": "青蛙姬（放血有瘾）",
+        "pinned_tweet_id": "1903068922070565313",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570466382365728771/1718090593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1869701810270961664/P39j1RK6_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 319,
+          "like_count": 43577,
+          "listed_count": 1,
+          "media_count": 1570,
+          "tweet_count": 14849
+        },
+        "url": "",
+        "username": "m8o9j6i4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
