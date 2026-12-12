@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102067460212166656",
+        "3_2102067460249890816"
+      ],
+      "media_source_tweet_id": [
+        "2102071003631472892",
+        "2102071003631472892"
+      ]
+    },
+    "author_id": "1700935161301655552",
+    "conversation_id": "2102130063085027610",
+    "created_at": "2026-09-21T20:17:17.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T21:17:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102130063085027610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "900298800601878528",
+          "start": 3,
+          "username": "NE2OP_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rTJwSS7z8i",
+          "end": 47,
+          "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+          "media_key": "3_2102067460212166656",
+          "start": 24,
+          "url": "https://t.co/rTJwSS7z8i"
+        },
+        {
+          "display_url": "pic.x.com/rTJwSS7z8i",
+          "end": 47,
+          "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+          "media_key": "3_2102067460249890816",
+          "start": 24,
+          "url": "https://t.co/rTJwSS7z8i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102130063085027610",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2102067460212166656"
+      },
+      {
+        "media_key": "3_2102067460249890816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102071003631472892",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NE2OP_: 仙女下凡来了……🙏🏻😭 https://t.co/rTJwSS7z8i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2014,
+        "media_key": "3_2102067460212166656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSwLN8PakAA0Ees.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1539,
+        "media_key": "3_2102067460249890816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSwLN8YaMAADI6z.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102067460212166656",
+            "3_2102067460249890816"
+          ],
+          "media_source_tweet_id": [
+            "2102071003631472892",
+            "2102071003631472892"
+          ]
+        },
+        "author_id": "1700935161301655552",
+        "conversation_id": "2102130063085027610",
+        "created_at": "2026-09-21T20:17:17.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T21:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102130063085027610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "900298800601878528",
+              "start": 3,
+              "username": "NE2OP_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rTJwSS7z8i",
+              "end": 47,
+              "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+              "media_key": "3_2102067460212166656",
+              "start": 24,
+              "url": "https://t.co/rTJwSS7z8i"
+            },
+            {
+              "display_url": "pic.x.com/rTJwSS7z8i",
+              "end": 47,
+              "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+              "media_key": "3_2102067460249890816",
+              "start": 24,
+              "url": "https://t.co/rTJwSS7z8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102130063085027610",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102067460212166656"
+          },
+          {
+            "media_key": "3_2102067460249890816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102071003631472892",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NE2OP_: 仙女下凡来了……🙏🏻😭 https://t.co/rTJwSS7z8i"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102067460212166656",
+            "3_2102067460249890816"
+          ]
+        },
+        "author_id": "900298800601878528",
+        "conversation_id": "2102071003631472892",
+        "created_at": "2026-09-21T16:22:36.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T17:08:33.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102067466948268103",
+          "2102067805596348738",
+          "2102071003631472892"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rTJwSS7z8i",
+              "end": 35,
+              "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+              "media_key": "3_2102067460212166656",
+              "start": 12,
+              "url": "https://t.co/rTJwSS7z8i"
+            },
+            {
+              "display_url": "pic.x.com/rTJwSS7z8i",
+              "end": 35,
+              "expanded_url": "https://x.com/NE2OP_/status/2102071003631472892/photo/1",
+              "media_key": "3_2102067460249890816",
+              "start": 12,
+              "url": "https://t.co/rTJwSS7z8i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102071003631472892",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2102067460212166656"
+          },
+          {
+            "media_key": "3_2102067460249890816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 3634,
+          "like_count": 312,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "仙女下凡来了……🙏🏻😭 https://t.co/rTJwSS7z8i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2102130063085027610",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098859467203035136/6PesI1Th_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2018,
+          "following_count": 1673,
+          "like_count": 46475,
+          "listed_count": 8,
+          "media_count": 1436,
+          "tweet_count": 22024
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-23T10:08:55.000Z",
+        "description": "AveMujica/東方/Arknights/Reverse1999/多忙",
+        "id": "900298800601878528",
+        "is_identity_verified": false,
+        "location": "巡り巡る星よ",
+        "most_recent_tweet_id": "2102078190374244370",
+        "name": "NE2OP",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/900298800601878528/1789478901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102022876283174912/g-QS_Fgg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21556,
+          "following_count": 127,
+          "like_count": 4177,
+          "listed_count": 97,
+          "media_count": 73,
+          "tweet_count": 270
+        },
+        "url": "",
+        "username": "NE2OP_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
